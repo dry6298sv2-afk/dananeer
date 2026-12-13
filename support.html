@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dananeer support · دعم دنانير</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #fbfaf7;
+        --fg: #1d2b25;
+        --muted: #5b6a63;
+        --line: #d9ddd7;
+        --accent: #1f5f4a;
+        --soft: #eef2ee;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #14201b;
+          --fg: #e8eee9;
+          --muted: #a6b3ac;
+          --line: #2c3b34;
+          --accent: #7fd0b2;
+          --soft: #1b2a24;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          17px/1.65 system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          'Noto Sans Arabic',
+          'Geeza Pro',
+          sans-serif;
+      }
+      main {
+        max-width: 44rem;
+        margin: 0 auto;
+        padding: 1.25rem 16px 3rem;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.25rem;
+        padding-bottom: 1rem;
+        margin-bottom: 1.5rem;
+        border-bottom: 1px solid var(--line);
+        font-size: 0.95rem;
+      }
+      nav a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      nav a[aria-current] {
+        font-weight: 700;
+        text-decoration: underline;
+      }
+      h1 {
+        font-size: 1.9rem;
+        line-height: 1.25;
+        margin: 0 0 0.75rem;
+      }
+      h2 {
+        font-size: 1.3rem;
+        line-height: 1.3;
+        margin: 2.2rem 0 0.5rem;
+        color: var(--accent);
+      }
+      p,
+      li {
+        margin: 0.5rem 0;
+      }
+      ul,
+      ol {
+        padding-inline-start: 1.4rem;
+      }
+      code {
+        background: var(--soft);
+        border-radius: 4px;
+        padding: 0.05em 0.3em;
+        font-size: 0.92em;
+      }
+      .table {
+        overflow-x: auto;
+        margin: 1rem 0;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 0.95rem;
+      }
+      th,
+      td {
+        border: 1px solid var(--line);
+        padding: 0.5rem 0.65rem;
+        text-align: start;
+        vertical-align: top;
+      }
+      th {
+        background: var(--soft);
+      }
+
+      section + section {
+        margin-top: 3rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--line);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="#en">English</a><a href="#ar" lang="ar">العربية</a
+        ><a href="privacy.html">Privacy policy · <span lang="ar">سياسة الخصوصية</span></a>
+      </nav>
+      <section id="en" lang="en" dir="ltr">
+        <h1>Dananeer support</h1>
+        <p>
+          Help for Dananeer, the money-habits app for Kuwait. Questions or problems:
+          jackserfobackup@gmail.com.
+        </p>
+        <h2>What the app does</h2>
+        <p>
+          Dananeer turns a bank statement into a plan you can follow, in Kuwaiti dinars. You add a
+          statement and the app works out your accounts, your payday, your regular bills and a
+          day-to-day amount that is left after your bills, until payday. It shows bills you pay
+          every month, helps with loans, cards and buy-now-pay-later payments, and suggests one
+          small habit at a time. In this version it keeps everything on your phone, and there is no
+          account.
+        </p>
+        <h2>How to get a statement from your bank</h2>
+        <p>Most Kuwaiti banks let you download a statement from their own app.</p>
+        <ol>
+          <li><strong>Open your bank's app.</strong> Find Statements (كشف الحساب).</li>
+          <li>
+            <strong>Pick the last 4 months.</strong> Tap Download PDF, or Share, then Save to Files.
+            Excel or CSV also work.
+          </li>
+          <li>
+            <strong>Come back to Dananeer.</strong> Tap &quot;Choose the statement&quot; and choose
+            the file.
+          </li>
+        </ol>
+        <p>
+          Do this for each account: your salary account and each credit card. This version reads
+          your statement on this phone.
+        </p>
+        <p>
+          If a PDF asks for a password, your bank set it. The app uses it once to open the file and
+          does not keep it. Not sure what it is? Your bank can tell you. If a PDF is only a picture
+          of a statement, the app cannot read it: download it again from your bank's app as a PDF
+          with text.
+        </p>
+        <h2>Backups and restore</h2>
+        <p>
+          Your data is on your phone, with no account, so a backup is how you keep it safe. Go to
+          Settings, then &quot;Your data&quot;, then &quot;Save a backup&quot;. Your phone's share
+          sheet opens: choose where to keep the file (Files, iCloud Drive, AirDrop, email). The file
+          is not encrypted, so keep it somewhere you trust.
+        </p>
+        <p>
+          To restore, go to Settings, then &quot;Your data&quot;, then &quot;Restore from a
+          backup&quot;, and choose the file. A restore replaces everything currently on the phone.
+          If you change your mind, you can take the restore back from &quot;History&quot; (also
+          under &quot;Your data&quot;) for 30 days, until the next restore.
+        </p>
+        <h2>Moving to a new phone</h2>
+        <ol>
+          <li>
+            On your old phone, save a backup (above) and move the file to your new phone, for
+            example with AirDrop, Files or email to yourself.
+          </li>
+          <li>Install Dananeer on the new phone. On the first screens you can tap Skip.</li>
+          <li>
+            Go to Settings, then &quot;Your data&quot;, then &quot;Restore from a backup&quot;, and
+            choose the file.
+          </li>
+        </ol>
+        <p>
+          A backup carries your accounts, statements, plans, name and companion. It does not carry
+          settings that belong to a phone: the app lock, your reminders, the language, and which
+          notifications you have read. It also leaves out &quot;History&quot; and what you asked in
+          &quot;Tell Dananeer&quot;. Set those again on the new phone, and allow notifications when
+          it asks.
+        </p>
+        <h2>The app lock</h2>
+        <p>
+          Settings has &quot;Lock the app&quot;. When it is on, the app asks for your Face ID,
+          fingerprint or passcode when you open it, and again if you were away from it for 30
+          seconds or more. The phone does the checking; the app never sees your face, fingerprint or
+          passcode. If the phone has no Face ID or fingerprint, it uses your passcode. The lock is
+          off until you turn it on. It keeps people from opening the app; it does not encrypt your
+          data or your backup files.
+        </p>
+        <h2>What the 🔔 is</h2>
+        <p>
+          The 🔔 at the top of the Overview is the app's own notification list. It holds tips,
+          reminders and questions from the app, for example &quot;We saw Tabby payments of 12.500.
+          Add it as a purchase?&quot;. New items show a count. Tap an item to open the screen it is
+          about, or use &quot;Mark all as read&quot;. It is separate from the reminders your phone
+          shows on the lock screen, which you control in Settings, under Reminders.
+        </p>
+        <h2>Buy now, pay later</h2>
+        <p>
+          For Tabby, Tamara, Tally, Deema or another plan, add the purchase in &quot;Buy now, pay
+          later&quot; on the Bills tab: the provider, the total, the number of payments and the
+          first date. The app splits the total and shows every payment from every plan in one list,
+          soonest first, with a reminder the day before each one and on the day if it is still
+          unpaid. Tap &quot;Mark as paid&quot; when you pay, or let the app mark it when a matching
+          payment shows in a new statement. Payments due before your next payday count as bills you
+          must pay when the app works out what is left after bills, until payday.
+        </p>
+        <h2>Paying off a credit card</h2>
+        <p>
+          If you carry a balance on a credit card, open the card in your accounts and tap &quot;Pay
+          it off&quot; (سداد). Set the amount still owed, a monthly payment and the day you pay it.
+          From then on the card is treated like a loan: it joins your loans and the snowball, and
+          its monthly payment shows with your bills until it is paid off. You can change the plan or
+          stop it at any time, and the card goes back to how it was counted before.
+        </p>
+        <h2>Questions</h2>
+        <p>
+          <strong>Is my data uploaded?</strong> Not in this version. Your statements are read on
+          your phone, and Dananeer has no account. In this version the app's own code makes no
+          internet request. The things you send are files you choose to share yourself, such as a
+          backup. A screenshot you add is read on your phone too, and not kept. If a later version
+          reads statements online, it will show what is sent, why, and how to delete it before
+          anything is sent. Read the full privacy policy for the details.
+        </p>
+        <p>
+          <strong>How do I erase everything?</strong> Go to Settings, then &quot;Your data&quot;,
+          then &quot;Delete everything on this phone&quot;, and confirm: everything Dananeer keeps
+          on the phone goes (save a backup first if you may want a copy). Deleting the app from your
+          phone does the same: Dananeer keeps its data in its own storage on the phone, and deleting
+          the app removes it. Backup files you saved yourself, and your phone's own backup, stay
+          where you put them, so delete those too if you want them gone. While the app is showing
+          its sample data, &quot;Start over with my own statement&quot; (in Settings) also clears
+          everything and returns to the first screen.
+        </p>
+        <p>
+          <strong>I lost my phone.</strong> Dananeer has no account, so we cannot recover your data
+          and nobody else can read it from us. If you saved a backup file, install the app on your
+          new phone and restore it (see &quot;Moving to a new phone&quot;). If you did not, add your
+          statements again: they rebuild your accounts, bills and plan. To protect the lost phone,
+          use your phone's own tools (Find My on iPhone, Find My Device on Android) to lock or erase
+          it.
+        </p>
+        <p>
+          <strong>Why is a number different from my bank's?</strong> The app counts from your
+          statements, so a few things make it differ:
+        </p>
+        <ul>
+          <li>
+            A balance is the balance printed on your latest statement plus what the app knows since.
+            If your last statement is a few days old, add a newer one to bring it up to today.
+          </li>
+          <li>
+            Payments your bank still shows as pending are not on a statement yet, so they are not
+            counted.
+          </li>
+          <li>
+            &quot;After bills, until payday&quot; is not your balance. It is what is left after your
+            bills and the plan for the month.
+          </li>
+          <li>
+            A credit card's balance from before your first statement is old debt: it does not reduce
+            what is left after bills, but new charges do.
+          </li>
+          <li>
+            The app counts in Kuwaiti dinars only. A statement in another currency is not added.
+          </li>
+          <li>
+            Lines that still need a category or an account (&quot;to assign&quot;) are not counted
+            until you place them.
+          </li>
+        </ul>
+        <p>
+          Open &quot;Your numbers&quot; (Settings) and tap &quot;Show the arithmetic&quot; on a
+          figure to see the working behind it, line by line. If a number still looks wrong, write to
+          us and say which screen it was on, without sending your statement.
+        </p>
+        <h2>Contact</h2>
+        <p>Salman Alotaibi, jackserfobackup@gmail.com.</p>
+      </section>
+      <section id="ar" lang="ar" dir="rtl">
+        <h1>دعم دنانير</h1>
+        <p>
+          مساعدة لتطبيق دنانير، تطبيق عادات الفلوس في الكويت. للأسئلة أو المشاكل:
+          jackserfobackup@gmail.com.
+        </p>
+        <h2>شنو يسوي التطبيق</h2>
+        <p>
+          تطبيق دنانير يحوّل كشف حسابك البنكي إلى خطة تقدر تمشي عليها، بالدينار الكويتي. تضيف كشفاً
+          والتطبيق يحدد حساباتك ويوم معاشك والتزاماتك الشهرية ومبلغاً يومياً متاحاً للصرف. ويبيّن لك
+          الالتزامات التي تدفعها كل شهر، ويساعدك في القروض والبطاقات ودفعات «اشتري الحين وادفع
+          بعدين»، ويقترح عليك عادة صغيرة وحدة كل مرة. وفي هذه النسخة يحفظ كل شيء على هاتفك، ولا يوجد
+          حساب.
+        </p>
+        <h2>كيف تحصل على الكشف من بنكك</h2>
+        <p>أغلب البنوك الكويتية تتيح لك تنزيل الكشف من تطبيقها.</p>
+        <ol>
+          <li><strong>افتح تطبيق البنك.</strong> دوّر على «كشف الحساب».</li>
+          <li>
+            <strong>اختار آخر 4 شهور.</strong> اضغط «تنزيل PDF»، أو «مشاركة ← حفظ في الملفات». وملف
+            Excel أو CSV يمشي بعد.
+          </li>
+          <li><strong>ارجع إلى تطبيق دنانير.</strong> اضغط «اختار الكشف» واختار الملف.</li>
+        </ol>
+        <p>سوّها لكل حساب: حساب المعاش وكل بطاقة ائتمانية. هالنسخة تقرا كشفك على هالتلفون.</p>
+        <p>
+          إذا طلب ملف PDF كلمة سر، فالبنك هو الذي وضعها. يستخدمها التطبيق مرة واحدة لفتح الملف ولا
+          يحفظها. وإذا لم تعرفها فالبنك يستطيع أن يخبرك بها. وإذا كان الـ PDF مجرد صورة لكشف فلا
+          يستطيع التطبيق قراءته: نزّله مرة ثانية من تطبيق البنك بصيغة PDF فيها نص.
+        </p>
+        <h2>النسخ الاحتياطي والاسترجاع</h2>
+        <p>
+          بياناتك على هاتفك، وما فيه حساب، فالنسخة الاحتياطية هي طريقتك لحفظها. روح إلى الإعدادات،
+          ثم «بياناتك»، ثم «احفظ نسخة احتياطية». تفتح قائمة المشاركة في هاتفك: اختار وين تحفظ الملف
+          (الملفات، أو iCloud Drive، أو AirDrop، أو البريد). الملف غير مشفّر، فاحفظه في مكان تثق
+          فيه.
+        </p>
+        <p>
+          وللاسترجاع: الإعدادات، ثم «بياناتك»، ثم «استرجع من نسخة احتياطية»، واختار الملف. الاسترجاع
+          يستبدل كل ما على الهاتف الآن. وإذا غيّرت رأيك، تقدر ترجع عن الاسترجاع من «السجل» (تحت
+          «بياناتك» بعد) لمدة 30 يوم، لين تسترجع نسخة ثانية.
+        </p>
+        <h2>الانتقال إلى هاتف جديد</h2>
+        <ol>
+          <li>
+            في هاتفك القديم احفظ نسخة احتياطية (أعلاه) وانقل الملف إلى الهاتف الجديد، مثلاً بـ
+            AirDrop أو الملفات أو بريد ترسله لنفسك.
+          </li>
+          <li>ثبّت تطبيق دنانير على الهاتف الجديد. في الشاشات الأولى تقدر تضغط «تخطّي».</li>
+          <li>روح إلى الإعدادات، ثم «بياناتك»، ثم «استرجع من نسخة احتياطية»، واختار الملف.</li>
+        </ol>
+        <p>
+          تحمل النسخة حساباتك وكشوفك وخططك واسمك ورفيقك. ولا تحمل الإعدادات الخاصة بكل هاتف: قفل
+          التطبيق، والتذكيرات، واللغة، والإشعارات التي قرأتها. ولا تحمل «السجل» ولا اللي سألته في
+          «قول لدنانير». اضبطها من جديد على الهاتف الجديد، واسمح بالإشعارات عندما يسألك.
+        </p>
+        <h2>قفل التطبيق</h2>
+        <p>
+          في الإعدادات خيار «قفل التطبيق». عندما يكون مفعّلاً يطلب التطبيق بصمة الوجه أو الإصبع أو
+          رمز القفل عند فتحه، ومرة ثانية إذا غبت عنه 30 ثانية أو أكثر. الهاتف هو الذي يتحقق،
+          والتطبيق لا يرى وجهك ولا بصمتك ولا رمز القفل. وإذا ما كان في هاتفك بصمة وجه أو إصبع
+          فيستخدم رمز القفل. القفل مطفأ حتى تفعّله. يمنع غيرك من فتح التطبيق، لكنه لا يشفّر بياناتك
+          ولا ملفات النسخ الاحتياطي.
+        </p>
+        <h2>شنو هذا الـ 🔔</h2>
+        <p>
+          الـ 🔔 في أعلى الشاشة الرئيسية هو قائمة إشعارات التطبيق نفسه. فيه نصائح وتذكيرات وأسئلة من
+          التطبيق، مثل «شفنا دفعات تابي بقيمة 12.500. نضيفها كمشترى؟». الجديد يظهر معه عدد. اضغط على
+          أي عنصر ليفتح الشاشة المتعلقة به، أو استخدم «علّم الكل مقروء». وهو منفصل عن التذكيرات التي
+          يعرضها هاتفك على شاشة القفل، وتتحكم فيها من الإعدادات، تحت التذكيرات.
+        </p>
+        <h2>اشتري الحين وادفع بعدين</h2>
+        <p>
+          لتابي أو تمارا أو تالي أو ديمة أو أي خطة ثانية، أضف المشترى في «اشتري الحين وادفع بعدين»
+          في تبويب الفواتير: المزوّد، والمبلغ الكلي، وعدد الدفعات، وتاريخ الأولى. يقسّم التطبيق
+          المبلغ ويعرض كل دفعات كل الخطط في قائمة واحدة، الأقرب أولاً، مع تذكير قبل كل دفعة بيوم،
+          وفي يومها إذا لم تُدفع بعد. اضغط «دفعتها» عندما تدفع، أو دع التطبيق يعلّمها عندما تظهر
+          دفعة مطابقة في كشف جديد. والدفعات المستحقة قبل المعاش الجاي تُحسب كالتزامات لازمة عندما
+          يحسب التطبيق المتاح للصرف.
+        </p>
+        <h2>سداد بطاقة ائتمانية</h2>
+        <p>
+          إذا عليك رصيد على بطاقة ائتمانية، افتح البطاقة في حساباتك واضغط «سداد». حدّد المبلغ
+          المتبقي، والقسط الشهري، واليوم الذي تدفع فيه. من ذلك الوقت تُعامل البطاقة مثل القرض: تدخل
+          مع قروضك وكرة الثلج، ويظهر قسطها الشهري مع فواتيرك إلى أن تنتهي. وتقدر تعدّل الخطة أو
+          توقفها في أي وقت، وترجع البطاقة كما كانت تُحسب قبل ذلك.
+        </p>
+        <h2>أسئلة</h2>
+        <p>
+          <strong>هل بياناتي تنرفع؟</strong> مو في هالنسخة. تُقرأ كشوفك على هاتفك، وتطبيق دنانير ما
+          له حساب. وفي هالنسخة شيفرة التطبيق نفسه ما تتصل بالإنترنت. واللي ترسله هو ملفات تختار
+          مشاركتها بنفسك، مثل النسخة الاحتياطية. ولقطة الشاشة اللي تضيفها تنقرا على هاتفك بعد، وما
+          تنحفظ. وإذا صارت نسخة لاحقة تقرا الكشوف أونلاين، بتعرض لك شنو ينرسل، وليش، وشلون تمسحه قبل
+          ما ينرسل أي شي. اقرأ سياسة الخصوصية الكاملة للتفاصيل.
+        </p>
+        <p>
+          <strong>كيف أشيل كل شي؟</strong> روح إلى الإعدادات، ثم «بياناتك»، ثم «امسح كل شي من
+          هالتلفون»، وأكّد: كل شي يحفظه تطبيق دنانير على الهاتف ينمسح (احفظ نسخة احتياطية أولاً إذا
+          تبي نسخة منه). وحذف التطبيق من هاتفك يسوي نفس الشي: تطبيق دنانير يحفظ بياناته في مساحته
+          الخاصة على الهاتف، وحذف التطبيق يزيلها. ملفات النسخ الاحتياطي اللي حفظتها بنفسك، ونسخة
+          هاتفك الاحتياطية، تبقى حيث وضعتها، فاحذفها هي بعد إذا تبيها تروح. وطول ما يعرض التطبيق
+          بياناته التجريبية، «ابدأ من جديد بكشفي» (في الإعدادات) يشيل كل شي بعد ويرجعك للشاشة
+          الأولى.
+        </p>
+        <p>
+          <strong>ضاع هاتفي.</strong> تطبيق دنانير ما له حساب، فلا نقدر نسترجع بياناتك، ولا أحد غيرك
+          يقدر يقرأها عندنا. إذا كنت حافظ ملف نسخة احتياطية، ثبّت التطبيق على هاتفك الجديد واسترجعه
+          (انظر «الانتقال إلى هاتف جديد»). وإذا ما حفظت، أضف كشوفك من جديد: منها يُعاد بناء حساباتك
+          والتزاماتك وخطتك. ولحماية الهاتف الضائع استخدم أدوات هاتفك نفسه («تحديد الموقع» في آيفون،
+          و«العثور على جهازي» في أندرويد) لقفله أو مسحه.
+        </p>
+        <p>
+          <strong>ليش رقم مختلف عن رقم البنك؟</strong> التطبيق يحسب من كشوفك، فتختلف الأرقام لأسباب
+          منها:
+        </p>
+        <ul>
+          <li>
+            الرصيد هو الرصيد المطبوع في آخر كشف عندك، مع ما يعرفه التطبيق بعده. إذا كان آخر كشف
+            قديماً بأيام فأضف كشفاً أحدث ليصل الرقم إلى اليوم.
+          </li>
+          <li>المدفوعات التي يعرضها البنك «قيد المعالجة» ليست في الكشف بعد، فلا تُحسب.</li>
+          <li>«المتاح للصرف» ليس رصيدك. هو ما يبقى بعد التزاماتك وخطة الشهر.</li>
+          <li>
+            رصيد البطاقة الائتمانية من قبل أول كشف دين قديم: لا ينقص المتاح للصرف، لكن المشتريات
+            الجديدة تنقصه.
+          </li>
+          <li>التطبيق يحسب بالدينار الكويتي فقط. والكشف بعملة أخرى لا يُضاف.</li>
+          <li>البنود التي تحتاج فئة أو حساباً («للتوزيع») لا تُحسب حتى توزعها.</li>
+        </ul>
+        <p>
+          افتح «أرقامك» (من الإعدادات) واضغط «شوف طريقة الحساب» عند أي رقم لترى الحساب وراءه، بنداً
+          بنداً. وإذا بقي الرقم غريباً فراسلنا واذكر في أي شاشة رأيته، من دون أن ترسل كشفك.
+        </p>
+        <h2>التواصل</h2>
+        <p>سلمان العتيبي، jackserfobackup@gmail.com.</p>
+      </section>
+    </main>
+  </body>
+</html>
